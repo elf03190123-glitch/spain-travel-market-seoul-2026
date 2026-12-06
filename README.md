@@ -6,4 +6,4 @@ Live page: https://elf03190123-glitch.github.io/spain-travel-market-seoul-2026/
 
 Places: Korea Tourism Organization (VisitKorea). Maps: Google Maps.
 
-Prepared by AVIAREPS Korea.
+Prepared by EJ.
